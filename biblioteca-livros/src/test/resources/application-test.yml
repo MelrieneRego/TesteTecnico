@@ -1,0 +1,21 @@
+spring:
+  data:
+    mongodb:
+      # sobrescrito em runtime pelo Testcontainers
+      uri: mongodb://localhost:27017/biblioteca_test
+    redis:
+      host: localhost
+      port: 6370
+
+  cache:
+    type: redis
+
+  error:
+    include-message: never
+    include-stacktrace: never
+
+logging:
+  level:
+    root: WARN
+    com.biblioteca: DEBUG
+    org.testcontainers: WARN
